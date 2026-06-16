@@ -1,0 +1,9 @@
+# PDF Merger & Splitter - Python Dependencies
+# ============================================
+# This file lists all required packages for the PDF utility
+
+# Core PDF processing library
+PyPDF2==3.0.1
+
+# Note: tkinter is included with Python by default
+# No need to install it via pip on most systems
